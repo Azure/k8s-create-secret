@@ -21,7 +21,7 @@ runs:
    using: 'composite'
    steps:
       - name: Setup Minikube
-        uses: medyagh/setup-minikube@latest
+        uses: medyagh/setup-minikube@e9e035a86bbc3caea26a450bd4dbf9d0c453682e # v0.0.21
         with:
            minikube-version: ${{ inputs.minikube-version }}
            kubernetes-version: ${{ inputs.kubernetes-version }}
